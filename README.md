@@ -120,3 +120,7 @@ python -I scripts/owner_overcharges.py <folder>      # optional: overcharged uni
 - The registry can't show voluntary move-outs, Rent Board orders, tax-rate pass-throughs under the pre-2022 ordinance, or grandfathered deposits. Flags that depend on these are marked as unclear, not as violations.
 - Unit labels are typed by landlords and sometimes change between years, so a unit's history can be split across labels.
 - Owners are the owner of record in the assessor's data.
+
+---
+
+Drafted with claude.
